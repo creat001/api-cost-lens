@@ -5,7 +5,7 @@ description = "Analyze API call CSV logs for latency, cost, and error rate"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-authors = [{ name = "Maintainer" }]
+authors = [{ name = "creat001" }]
 
 [project.scripts]
 api-cost-lens = "api_cost_lens.analyze:main"
