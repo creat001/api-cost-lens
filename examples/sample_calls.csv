@@ -1,0 +1,5 @@
+timestamp,provider,model,status_code,latency_ms,input_tokens,output_tokens,usd_cost
+2026-06-01T09:00:00Z,openai,gpt-demo-small,200,420,1200,280,0.0140
+2026-06-01T09:05:00Z,openai,gpt-demo-small,200,390,880,210,0.0101
+2026-06-01T09:09:00Z,local,llama-local,200,180,600,160,0.0000
+2026-06-01T09:15:00Z,openai,gpt-demo-large,429,950,1600,0,0.0000
